@@ -1,0 +1,22 @@
+# ppe_dataset.yaml
+path: C:/wamp64/www/vision ai/server/ppe_detection/datasets/combined_dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Classes
+nc: 10  # Total classes
+names: 
+  0: person
+  1: helmet
+  2: no_helmet
+  3: vest
+  4: no_vest
+  5: gloves
+  6: no_gloves
+  7: goggles
+  8: no_goggles
+  9: shoes
+
+# Download script/instructions (optional)
+# download: bash download.sh

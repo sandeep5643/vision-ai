@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['not-wearing', 'wearing-earphones', 'wearing-headphones']
+
+roboflow:
+  workspace: developer-xv4hf
+  project: headphone-earphone-detection-v2-skfxh
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/developer-xv4hf/headphone-earphone-detection-v2-skfxh/dataset/2

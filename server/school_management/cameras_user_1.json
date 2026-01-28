@@ -1,0 +1,11 @@
+[
+  {
+    "name": "office 2",
+    "rtsp_url": "rtsp://aman:123456@192.168.31.153:1945/aman",
+    "position": "corridor",
+    "is_active": true,
+    "created_at": "2025-12-18T18:42:10.256698",
+    "user_id": 1,
+    "id": "c53c1972"
+  }
+]
